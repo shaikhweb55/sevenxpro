@@ -1,9 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P6MK7P5K"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-SC5QNMY8SW');
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SEVENX PRO — Account Setup &amp; Member Portal</title>
+  <title>SEVENX PRO</title>
   <style>
     * {
       box-sizing: border-box;
@@ -13,14 +20,18 @@
       font-family: Arial, sans-serif;
       background-color: #0b0b0c;
       color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
     }
     .header {
       background: #000000;
       border-bottom: 2px solid #facc15;
       padding: 16px 24px;
-      font-size: 22px;
+      font-size: 24px;
       font-weight: bold;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.05em;
+      text-align: center;
     }
     .header .gold {
       color: #facc15;
@@ -29,84 +40,64 @@
       color: #ffffff;
     }
     .wrap {
-      max-width: 720px;
-      margin: 48px auto;
-      padding: 0 20px;
+      flex: 1;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 12vh 20px 24px;
     }
-    .box {
-      background: #141416;
-      border: 1px solid #facc15;
-      border-radius: 14px;
-      padding: 36px 28px;
-      text-align: center;
-    }
-    .badge {
-      display: inline-block;
-      font-size: 12px;
-      font-weight: bold;
-      color: #facc15;
-      border: 1px solid #facc15;
-      border-radius: 999px;
-      padding: 5px 14px;
-      margin-bottom: 16px;
-      letter-spacing: 0.04em;
-    }
-    h1 {
-      margin: 0 0 12px;
-      font-size: 28px;
-      color: #ffffff;
-    }
-    p {
-      margin: 0 0 24px;
-      font-size: 16px;
-      color: #cbd5e1;
-      line-height: 1.5;
+    .buttons-box {
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
     }
     .btn {
-      display: inline-block;
-      background: #f97316;
-      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      text-align: center;
       text-decoration: none;
       font-weight: bold;
-      font-size: 16px;
-      padding: 14px 32px;
-      border-radius: 8px;
-    }
-    .btn:hover {
-      background: #ea580c;
-    }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-      margin-top: 24px;
-      text-align: left;
-    }
-    .card {
-      background: #141416;
-      border: 1px solid #2d2d32;
+      font-size: 18px;
+      padding: 18px 24px;
       border-radius: 10px;
-      padding: 16px;
+      letter-spacing: 0.03em;
+      transition: transform 0.1s ease, opacity 0.2s ease;
     }
-    .card h3 {
-      margin: 0 0 6px;
-      font-size: 15px;
-      color: #facc15;
+    .btn:active {
+      transform: scale(0.98);
     }
-    .card p {
-      margin: 0;
-      font-size: 13px;
-      color: #cbd5e1;
+    .btn svg {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
     }
-    @media (max-width: 640px) {
-      .cards {
-        grid-template-columns: 1fr;
-      }
-      .btn {
-        width: 100%;
-      }
+    .btn-whatsapp {
+      background: #22c55e;
+      color: #000000;
+    }
+    .btn-whatsapp:hover {
+      background: #16a34a;
+    }
+    .btn-register {
+      background: #facc15;
+      color: #000000;
+    }
+    .btn-register:hover {
+      background: #eab308;
     }
   </style>
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "u06q8qef1j");
+  </script>
 </head>
 <body>
   <div class="header">
@@ -114,29 +105,71 @@
   </div>
 
   <div class="wrap">
-    <div class="box">
-      <div class="badge">MEMBER PORTAL &bull; OFFICIAL ONBOARDING</div>
-      <h1>Start Your SEVENX PRO Account</h1>
-      <p>
-        Open the registration screen to create your profile and get started in a few minutes.
-      </p>
-      <a class="btn" href="https://www.7xbat.in/sign-up">Proceed to Registration</a>
-    </div>
+    <div class="buttons-box">
+      <a class="btn btn-whatsapp" href="whatsapp://send?phone=919167196486&text=Hi%2C%20I%20want%20new%20ID">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+        </svg>
+        <span>GET ID ON WHATSAPP</span>
+      </a>
 
-    <div class="cards">
-      <div class="card">
-        <h3>Quick Onboarding</h3>
-        <p>Follow simple steps to get your account ready without delay.</p>
-      </div>
-      <div class="card">
-        <h3>Direct Link</h3>
-        <p>Use the button above to open the official registration page.</p>
-      </div>
-      <div class="card">
-        <h3>Clear Steps</h3>
-        <p>Every stage is straightforward so you can finish smoothly.</p>
-      </div>
+      <a class="btn btn-register" href="https://www.7xbat.in/sign-up">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M2 12h20"></path>
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+        </svg>
+        <span>REGISTER NOW</span>
+      </a>
     </div>
   </div>
+
+  <script>
+    document.addEventListener('click', function (e) {
+      var target = e.target.closest('a, button, [role="button"], .btn, .cta');
+      if (!target) return;
+
+      var href = target.getAttribute('href') || '';
+      var text = (target.innerText || '').trim();
+      var hrefLower = href.toLowerCase();
+      var textLower = text.toLowerCase();
+
+      var eventName = null;
+
+      if (
+        hrefLower.indexOf('whatsapp://') !== -1 ||
+        hrefLower.indexOf('wa.me') !== -1 ||
+        hrefLower.indexOf('whatsapp') !== -1 ||
+        textLower.indexOf('whatsapp') !== -1
+      ) {
+        eventName = 'whatsapp_cta_click';
+      } else if (
+        hrefLower.indexOf('7xbat') !== -1 ||
+        hrefLower.indexOf('sign-up') !== -1 ||
+        textLower.indexOf('register') !== -1 ||
+        textLower.indexOf('reg!ster') !== -1 ||
+        textLower.indexOf('!d') !== -1
+      ) {
+        eventName = 'register_cta_click';
+      }
+
+      if (!eventName) return;
+
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: eventName,
+        link_url: href,
+        link_text: text
+      });
+
+      if (typeof gtag === 'function') {
+        gtag('event', eventName, {
+          link_url: href,
+          link_text: text,
+          send_to: 'G-SC5QNMY8SW'
+        });
+      }
+    });
+  </script>
 </body>
 </html>
